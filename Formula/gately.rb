@@ -6,23 +6,23 @@ class Gately < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/wangwanjie/gately/releases/download/v0.7.4/gately_v0.7.4_darwin_arm64.tar.gz"
-      sha256 "43bec2fb9f074e3703fd559149bd2635d07816c2e341dd8db7d6cc3131f714ad"
+      url "https://github.com/wangwanjie/gately/releases/download/v0.7.5/gately_v0.7.5_darwin_arm64.tar.gz"
+      sha256 "ca652ae0d1dd244146433159225c13f205a894c7a840d12e5ee0882cd0427c42"
     end
     on_intel do
-      url "https://github.com/wangwanjie/gately/releases/download/v0.7.4/gately_v0.7.4_darwin_amd64.tar.gz"
-      sha256 "2220ba45cbaf2674c014657f6da5928e44f1ddf0b751355c720e6fb908be2160"
+      url "https://github.com/wangwanjie/gately/releases/download/v0.7.5/gately_v0.7.5_darwin_amd64.tar.gz"
+      sha256 "fd2898cbf9fc38ce9725f4af0824111d70c6915a7de277e7557bf5fa2c514a39"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/wangwanjie/gately/releases/download/v0.7.4/gately_v0.7.4_linux_arm64.tar.gz"
-      sha256 "9601fca3a834f0f290141009bb8595ffb371029439c4d2a39b0775c0cd99c643"
+      url "https://github.com/wangwanjie/gately/releases/download/v0.7.5/gately_v0.7.5_linux_arm64.tar.gz"
+      sha256 "97a5cf4a9db2fa990a0b4bd9b27d45b33738267985cbfa140cee9e7500772539"
     end
     on_intel do
-      url "https://github.com/wangwanjie/gately/releases/download/v0.7.4/gately_v0.7.4_linux_amd64.tar.gz"
-      sha256 "611f91cb942bce274a850ddfdd2b274f73e396415ca0fcc2803c6b4a1fbf6bea"
+      url "https://github.com/wangwanjie/gately/releases/download/v0.7.5/gately_v0.7.5_linux_amd64.tar.gz"
+      sha256 "a6d00e7125bb26b1b75e546697ec5810d66b20391b25ef388e25fbd6408b8ada"
     end
   end
 
