@@ -2,7 +2,6 @@
 class Gately < Formula
   desc "Self-hosted gateway: reverse proxy, certificates, DDNS, port forwarding and more"
   homepage "https://gately.cn"
-  version "0.7.4"
   license "Apache-2.0"
 
   on_macos do
